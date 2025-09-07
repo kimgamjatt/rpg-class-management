@@ -1,0 +1,14 @@
+{
+  "studentId": "student-1",
+  "studentName": "김민수",
+  "praiseCards": [],
+  "totalReceived": 0,
+  "categoryCounts": {
+    "academic": 0,
+    "character": 0,
+    "creativity": 0,
+    "cooperation": 0,
+    "leadership": 0
+  },
+  "lastUpdated": "2024-12-19T10:30:00Z"
+}

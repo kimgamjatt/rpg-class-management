@@ -1,0 +1,19 @@
+ClassContext의 마지막 return 부분에 다음을 추가해야 함:
+
+return (
+  <ClassContext.Provider value={{
+    // 기존 항목들...
+    students,
+    setStudents, // <- 이것을 추가
+    // 나머지 항목들...
+  }}>
+    {children}
+  </ClassContext.Provider>
+);
+
+그리고 상점 관련 함수들도 추가해야 함:
+- purchaseItem
+- equipCharacterItem  
+- unequipCharacterItem
+- getStudentCharacterEquipment
+- updateStudentCharacterEquipment

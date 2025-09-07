@@ -1,0 +1,74 @@
+{
+  "version": "1.0",
+  "backupType": "auto",
+  "timestamp": "2024-12-18T18:00:00Z",
+  "metadata": {
+    "createdBy": "system",
+    "description": "일일 자동 백업 (8명)",
+    "totalStudents": 8,
+    "totalMissions": 24,
+    "totalPraiseCards": 5,
+    "systemVersion": "RPG_CLASS_V1.0",
+    "backupSize": "189KB",
+    "dataIntegrity": "verified"
+  },
+  "classData": {
+    "students": [
+      {
+        "basicInfo": {
+          "id": "student-1",
+          "name": "김민수",
+          "number": 1,
+          "level": 2,
+          "experience": 25,
+          "meso": 350,
+          "diamond": 250
+        },
+        "summary": {
+          "completedMissions": 3,
+          "praiseCardsCount": 2,
+          "totalExpEarned": 430
+        }
+      },
+      {
+        "basicInfo": {
+          "id": "student-2",
+          "name": "이서연", 
+          "number": 2,
+          "level": 1,
+          "experience": 75,
+          "meso": 150,
+          "diamond": 120
+        },
+        "summary": {
+          "completedMissions": 2,
+          "praiseCardsCount": 1,
+          "totalExpEarned": 250
+        }
+      },
+      {
+        "basicInfo": {
+          "id": "student-3",
+          "name": "박준호",
+          "number": 3, 
+          "level": 3,
+          "experience": 50,
+          "meso": 500,
+          "diamond": 400
+        },
+        "summary": {
+          "completedMissions": 4,
+          "praiseCardsCount": 2,
+          "totalExpEarned": 520
+        }
+      }
+    ],
+    "systemInfo": {
+      "autoBackupEnabled": true,
+      "backupFrequency": "daily",
+      "backupTime": "18:00",
+      "lastBackupStatus": "success",
+      "nextScheduledBackup": "2024-12-19T18:00:00Z"
+    }
+  }
+}

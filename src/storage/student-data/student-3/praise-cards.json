@@ -1,0 +1,25 @@
+{
+  "studentId": "student-3",
+  "studentName": "박준호",
+  "praiseCards": [
+    {
+      "id": "praise-003",
+      "title": "창의력 폭발 챌린지",
+      "description": "새로운 발명품이나 아이디어를 생각해서 실제로 만들어보세요!",
+      "category": "creativity",
+      "rarity": "silver",
+      "givenBy": "선생님",
+      "givenDate": "2024-12-19T08:20:00Z",
+      "message": "창의력 폭발 챌린지 미션을 중급 수준으로 완료했습니다!"
+    }
+  ],
+  "totalReceived": 1,
+  "categoryCounts": {
+    "academic": 0,
+    "character": 0,
+    "creativity": 1,
+    "cooperation": 0,
+    "leadership": 0
+  },
+  "lastUpdated": "2024-12-19T10:30:00Z"
+}

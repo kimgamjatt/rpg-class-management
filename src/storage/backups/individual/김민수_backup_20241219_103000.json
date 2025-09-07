@@ -1,0 +1,92 @@
+{
+  "version": "1.0",
+  "backupType": "individual",
+  "timestamp": "2024-12-19T10:30:00Z",
+  "metadata": {
+    "createdBy": "teacher",
+    "description": "김민수 개별 데이터 백업",
+    "studentId": "student-1",
+    "studentName": "김민수"
+  },
+  "studentData": {
+    "basicInfo": {
+      "id": "student-1",
+      "name": "김민수",
+      "number": 1,
+      "level": 2,
+      "experience": 25,
+      "experienceToNext": 100,
+      "meso": 350,
+      "diamond": 250,
+      "job": "초보자",
+      "abilities": {
+        "intelligence": 3,
+        "diligence": 5,
+        "creativity": 2,
+        "character": 4,
+        "fitness": 1,
+        "communication": 3
+      }
+    },
+    "missions": [
+      {
+        "id": "mission-001",
+        "title": "📚 독서록 작성하기",
+        "description": "좋아하는 책을 읽고 독서록을 한 페이지 작성해보세요.",
+        "type": "completion",
+        "expReward": 80,
+        "mesoReward": 120,
+        "diamondReward": 50,
+        "isCompleted": true,
+        "assignedDate": "2024-12-19T09:00:00Z",
+        "completedDate": "2024-12-19T09:15:00Z",
+        "isRepeatable": false,
+        "isStudentCheckable": true
+      }
+    ],
+    "personalData": {
+      "inventory": [],
+      "praiseCards": [
+        {
+          "id": "praise-001",
+          "title": "독서록 작성하기",
+          "description": "좋아하는 책을 읽고 독서록을 한 페이지 작성해보세요.",
+          "category": "academic",
+          "rarity": "bronze",
+          "givenBy": "선생님",
+          "givenDate": "2024-12-19T09:15:00Z",
+          "message": "독서록 작성하기 미션을 성공적으로 완료했습니다!"
+        }
+      ],
+      "submissionHistory": [],
+      "achievements": [],
+      "personalStats": {
+        "totalMissionsCompleted": 1,
+        "totalExpEarned": 80,
+        "totalMesoEarned": 120,
+        "totalDiamondEarned": 50,
+        "levelUpCount": 1,
+        "praiseCardsReceived": 1,
+        "submissionsCount": 0,
+        "perfectAttendanceDays": 5,
+        "joinDate": "2024-12-15T00:00:00Z",
+        "lastActiveDate": "2024-12-19T09:15:00Z"
+      },
+      "preferences": {
+        "favoriteColor": "#e8b4cb",
+        "motto": "열심히 하자!",
+        "goals": ["레벨업하기", "친구들과 잘지내기"]
+      },
+      "missionHistory": [
+        {
+          "id": "mission-001",
+          "title": "📚 독서록 작성하기",
+          "isCompleted": true,
+          "completedDate": "2024-12-19T09:15:00Z",
+          "expReward": 80,
+          "mesoReward": 120
+        }
+      ]
+    }
+  }
+}

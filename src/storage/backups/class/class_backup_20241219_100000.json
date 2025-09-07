@@ -1,0 +1,63 @@
+{
+  "version": "1.0",
+  "backupType": "class",
+  "timestamp": "2024-12-19T10:00:00Z",
+  "metadata": {
+    "createdBy": "teacher",
+    "description": "전체 학급 데이터 백업",
+    "totalStudents": 8,
+    "totalMissions": 24,
+    "totalPraiseCards": 3,
+    "classVersion": "RPG_CLASS_V1.0"
+  },
+  "classData": {
+    "students": [
+      {
+        "basicInfo": {
+          "id": "student-1",
+          "name": "김민수",
+          "number": 1,
+          "level": 2,
+          "experience": 25,
+          "experienceToNext": 100,
+          "meso": 350,
+          "diamond": 250,
+          "job": "초보자"
+        },
+        "abilities": {
+          "intelligence": 3,
+          "diligence": 5,
+          "creativity": 2,
+          "character": 4,
+          "fitness": 1,
+          "communication": 3
+        },
+        "missions": [],
+        "personalData": {
+          "praiseCards": [
+            {
+              "id": "praise-001",
+              "title": "독서록 작성하기",
+              "category": "academic",
+              "rarity": "bronze",
+              "givenBy": "선생님",
+              "givenDate": "2024-12-19T09:15:00Z"
+            }
+          ],
+          "personalStats": {
+            "totalMissionsCompleted": 1,
+            "totalExpEarned": 80,
+            "totalMesoEarned": 120,
+            "totalDiamondEarned": 50,
+            "praiseCardsReceived": 1
+          }
+        }
+      }
+    ],
+    "systemInfo": {
+      "lastBackupDate": "2024-12-19T10:00:00Z",
+      "systemVersion": "1.0",
+      "dataIntegrity": "verified"
+    }
+  }
+}

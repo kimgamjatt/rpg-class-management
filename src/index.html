@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.ico" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    
+    <!-- 기본 메타데이터 -->
+    <title>RPG 학급관리 시스템</title>
+    <meta name="description" content="게임처럼 재미있는 학급 운영 시스템. 학생들의 성장을 레벨업으로 시각화하고 미션으로 동기부여하는 교육 혁신 도구입니다." />
+    <meta name="keywords" content="RPG, 학급관리, 교육게임화, 에듀테크, 교사도구, 학생관리, 레벨업, 미션" />
+    <meta name="author" content="RPG 학급관리 시스템" />
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="" />
+    <meta property="og:title" content="RPG 학급관리 시스템 🎮" />
+    <meta property="og:description" content="게임처럼 재미있는 학급 운영! 학생들의 성장을 레벨업으로 시각화하고 미션으로 동기부여하는 교육 혁신 도구입니다." />
+    <meta property="og:site_name" content="RPG 학급관리 시스템" />
+    
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image" />
+    <meta property="twitter:url" content="" />
+    <meta property="twitter:title" content="RPG 학급관리 시스템 🎮" />
+    <meta property="twitter:description" content="게임처럼 재미있는 학급 운영! 학생들의 성장을 레벨업으로 시각화하고 미션으로 동기부여하는 교육 혁신 도구입니다." />
+    
+    <!-- PWA 및 모바일 최적화 -->
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <meta name="apple-mobile-web-app-title" content="RPG 학급관리" />
+    <meta name="format-detection" content="telephone=no" />
+    
+    <!-- PWA Manifest -->
+    <link rel="manifest" href="/manifest.json" />
+    
+    <!-- PWA 아이콘 -->
+    <link rel="apple-touch-icon" sizes="152x152" href="/icons/icon-152x152.png" />
+    <link rel="apple-touch-icon" sizes="192x192" href="/icons/icon-192x192.png" />
+    <link rel="apple-touch-icon" sizes="512x512" href="/icons/icon-512x512.png" />
+    
+    <!-- Windows 타일 -->
+    <meta name="msapplication-TileColor" content="#e8b4cb" />
+    <meta name="msapplication-TileImage" content="/icons/icon-144x144.png" />
+    <meta name="msapplication-config" content="/browserconfig.xml" />
+    
+    <!-- 테마 색상 -->
+    <meta name="theme-color" content="#e8b4cb" />
+    <meta name="msapplication-navbutton-color" content="#e8b4cb" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="#e8b4cb" />
+    
+    <!-- 보안 -->
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' 'unsafe-eval'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https: blob:; connect-src 'self' https: wss:;" />
+    <meta http-equiv="X-Content-Type-Options" content="nosniff" />
+    <meta http-equiv="X-Frame-Options" content="DENY" />
+    <meta http-equiv="X-XSS-Protection" content="1; mode=block" />
+    
+    <!-- 프리로드 -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    
+    <!-- 글로벌 스타일 로드 -->
+    <link rel="stylesheet" href="/styles/globals.css" />
+    
+    <!-- 학생 개별 페이지 감지를 위한 스크립트 -->
+    <script>
+      // 페이지 로드 즉시 학생 개별 페이지인지 확인
+      (function() {
+        const path = window.location.pathname;
+        const studentPathMatch = path.match(/^\/student\/([^\/]+)/);
+        
+        if (studentPathMatch) {
+          console.log('🎯 학생 개별 페이지 접근 감지:', studentPathMatch[1]);
+          
+          // 메타데이터 즉시 업데이트
+          const studentId = decodeURIComponent(studentPathMatch[1]);
+          document.title = `${studentId} 학생 페이지 - RPG 학급관리`;
+          
+          // Open Graph 업데이트
+          const ogTitle = document.querySelector('meta[property="og:title"]');
+          if (ogTitle) {
+            ogTitle.setAttribute('content', `${studentId} 학생 전용 페이지 🎯`);
+          }
+          
+          const ogDescription = document.querySelector('meta[property="og:description"]');
+          if (ogDescription) {
+            ogDescription.setAttribute('content', `${studentId} 학생의 개인 학습 현황과 RPG 캐릭터 성장을 확인하세요!`);
+          }
+          
+          // 학생 접근 로그
+          console.log('📱 학생 개별 페이지 메타데이터 설정 완료');
+        }
+      })();
+    </script>
+    
+    <!-- 서비스 워커 등록 (개선된 버전) -->
+    <script>
+      if ('serviceWorker' in navigator) {
+        window.addEventListener('load', function() {
+          navigator.serviceWorker.register('/sw.js', {
+            scope: '/'
+          }).then(function(registration) {
+            console.log('✅ ServiceWorker 등록 성공:', registration.scope);
+            
+            // 업데이트 확인
+            registration.addEventListener('updatefound', () => {
+              console.log('🔄 ServiceWorker 업데이트 발견');
+            });
+          }).catch(function(err) {
+            console.log('❌ ServiceWorker 등록 실패:', err);
+          });
+        });
+        
+        // Service Worker 메시지 처리
+        navigator.serviceWorker.addEventListener('message', event => {
+          console.log('📨 ServiceWorker 메시지:', event.data);
+        });
+      }
+    </script>
+  </head>
+  
+  <body>
+    <!-- 로딩 중 표시 -->
+    <div id="loading-screen" style="position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: linear-gradient(135deg, #fdf2f8, #f3e8ff, #eff6ff); display: flex; align-items: center; justify-content: center; z-index: 9999;">
+      <div style="text-align: center;">
+        <div style="width: 60px; height: 60px; border: 4px solid #e8b4cb; border-top: 4px solid transparent; border-radius: 50%; animation: spin 1s linear infinite; margin: 0 auto 20px;"></div>
+        <h2 style="color: #7c2d8a; font-size: 20px; font-weight: 600; margin: 0 0 8px; font-family: 'Noto Sans KR', sans-serif;">RPG 학급관리 시스템</h2>
+        <p style="color: #9ca3af; font-size: 14px; margin: 0; font-family: 'Noto Sans KR', sans-serif;">로딩 중...</p>
+      </div>
+    </div>
+    
+    <style>
+      @keyframes spin {
+        0% { transform: rotate(0deg); }
+        100% { transform: rotate(360deg); }
+      }
+    </style>
+    
+    <!-- React 앱이 마운트될 루트 엘리먼트 -->
+    <div id="root"></div>
+    
+    <!-- 앱 로딩 완료 후 로딩 화면 숨기기 -->
+    <script>
+      // React 앱이 로드되면 로딩 화면 제거
+      window.addEventListener('DOMContentLoaded', function() {
+        setTimeout(function() {
+          const loadingScreen = document.getElementById('loading-screen');
+          if (loadingScreen) {
+            loadingScreen.style.opacity = '0';
+            loadingScreen.style.transition = 'opacity 0.5s ease-out';
+            setTimeout(function() {
+              loadingScreen.style.display = 'none';
+            }, 500);
+          }
+        }, 1000); // 1초 후 숨기기
+      });
+    </script>
+    
+    <!-- React 앱 스크립트 (Vite나 다른 번들러에서 자동 주입됨) -->
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

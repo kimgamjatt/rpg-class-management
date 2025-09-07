@@ -1,0 +1,39 @@
+{
+  "studentId": "student-1",
+  "studentName": "김민수",
+  "currentBalance": {
+    "experience": 25,
+    "meso": 350,
+    "diamond": 250
+  },
+  "totalEarned": {
+    "experience": 505,
+    "meso": 720,
+    "diamond": 370
+  },
+  "lastUpdated": "2024-12-19T10:30:00Z",
+  "transactions": [
+    {
+      "id": "tx-001",
+      "type": "earn",
+      "source": "mission_completion",
+      "amount": {
+        "experience": 80,
+        "meso": 120,
+        "diamond": 50
+      },
+      "description": "독서록 작성하기 미션 완료",
+      "timestamp": "2024-12-19T09:15:00Z"
+    },
+    {
+      "id": "tx-002", 
+      "type": "earn",
+      "source": "level_up",
+      "amount": {
+        "diamond": 100
+      },
+      "description": "레벨 2 달성 보상",
+      "timestamp": "2024-12-19T09:20:00Z"
+    }
+  ]
+}

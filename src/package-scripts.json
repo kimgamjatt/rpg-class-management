@@ -1,0 +1,12 @@
+{
+  "scripts": {
+    "analyze:files": "echo '📊 파일 분석을 시작합니다...' && find . -name '*.tsx' -o -name '*.ts' | grep -v node_modules | xargs wc -l | sort -n",
+    "analyze:large": "echo '📏 큰 파일들을 찾습니다...' && find . -name '*.tsx' -o -name '*.ts' | grep -v node_modules | xargs wc -l | sort -n | tail -10",
+    "analyze:components": "echo '🧩 컴포넌트 파일들을 분석합니다...' && find ./components -name '*.tsx' | xargs wc -l | sort -n",
+    "analyze:contexts": "echo '🔄 Context 파일들을 분석합니다...' && find ./contexts -name '*.tsx' | xargs wc -l | sort -n",
+    "check:duplicates": "echo '🔍 중복 코드를 검사합니다...' && grep -r 'import.*from' --include='*.tsx' --include='*.ts' . | sort | uniq -d",
+    "lint:size": "echo '📐 파일 크기 검사를 실행합니다...' && eslint . --ext .ts,.tsx --rule 'max-lines: [error, 500]'",
+    "refactor:suggest": "echo '💡 리팩토링 제안을 생성합니다...' && node -e \"console.log('리팩토링 도구는 /scripts/refactorHelper.ts를 참조하세요')\"",
+    "cleanup:unused": "echo '🧹 사용하지 않는 파일을 찾습니다...' && find . -name '*.tsx' -o -name '*.ts' | grep -v node_modules | while read file; do echo \"분석: $file\"; done"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "studentId": "student-2",
+  "studentName": "이서연",
+  "currentBalance": {
+    "experience": 75,
+    "meso": 150,
+    "diamond": 120
+  },
+  "totalEarned": {
+    "experience": 225,
+    "meso": 400,
+    "diamond": 270
+  },
+  "lastUpdated": "2024-12-19T10:30:00Z",
+  "transactions": [
+    {
+      "id": "tx-003",
+      "type": "earn",
+      "source": "mission_completion",
+      "amount": {
+        "experience": 150,
+        "meso": 250,
+        "diamond": 150
+      },
+      "description": "창의적 프로젝트 발표 미션 완료 (상급)",
+      "timestamp": "2024-12-19T08:45:00Z"
+    }
+  ]
+}

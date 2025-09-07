@@ -1,0 +1,41 @@
+[project]
+# Supabase 프로젝트 설정
+
+[api]
+# API 설정
+enabled = true
+port = 54321
+schemas = ["public", "graphql_public"]
+extra_search_path = ["public", "extensions"]
+max_rows = 1000
+
+[auth]
+# 인증 설정
+enabled = true
+port = 54322
+
+[storage]
+# 스토리지 설정
+enabled = true
+port = 54323
+
+[edge_functions]
+# Edge Functions 설정
+enabled = true
+port = 54324
+
+[studio]
+# Studio 설정
+enabled = true
+port = 54323
+
+# SPA 라우팅을 위한 리다이렉트 설정
+[redirects]
+from = "/student/*"
+to = "/index.html"
+status = 200
+
+[[redirects]]
+from = "/*"
+to = "/index.html"
+status = 200

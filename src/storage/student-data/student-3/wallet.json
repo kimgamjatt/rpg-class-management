@@ -1,0 +1,39 @@
+{
+  "studentId": "student-3",
+  "studentName": "박준호",
+  "currentBalance": {
+    "experience": 50,
+    "meso": 500,
+    "diamond": 400
+  },
+  "totalEarned": {
+    "experience": 350,
+    "meso": 700,
+    "diamond": 500
+  },
+  "lastUpdated": "2024-12-19T10:30:00Z",
+  "transactions": [
+    {
+      "id": "tx-005",
+      "type": "earn",
+      "source": "challenge_completion",
+      "amount": {
+        "experience": 150,
+        "meso": 250,
+        "diamond": 200
+      },
+      "description": "창의력 폭발 챌린지 완료 (중급)",
+      "timestamp": "2024-12-19T08:20:00Z"
+    },
+    {
+      "id": "tx-006",
+      "type": "earn", 
+      "source": "level_up",
+      "amount": {
+        "diamond": 100
+      },
+      "description": "레벨 3 달성 보상",
+      "timestamp": "2024-12-19T08:25:00Z"
+    }
+  ]
+}

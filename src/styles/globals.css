@@ -1,0 +1,222 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;600;700&display=swap');
+
+/* Tailwind v4 기본 설정 */
+@import "tailwindcss";
+
+/* 기본 CSS 변수 정의 */
+:root {
+  /* 폰트 관련 */
+  --font-family: 'Noto Sans KR', sans-serif;
+  --font-size: 15px;
+  
+  /* 파스텔 톤 색상 체계 */
+  --background: #ffffff;
+  --foreground: #4a4658;
+  --primary: #e8b4cb;
+  --primary-foreground: #ffffff;
+  --secondary: #f5e6f0;
+  --secondary-foreground: #6b4d5c;
+  --muted: #f0edf7;
+  --muted-foreground: #7c7a82;
+  --accent: #e6e0f0;
+  --accent-foreground: #5d4e6b;
+  --destructive: #e8a4a4;
+  --destructive-foreground: #ffffff;
+  --border: #e6dff0;
+  --input: transparent;
+  --ring: #e8b4cb;
+  --radius: 1rem;
+  
+  /* 사이드바 색상 */
+  --sidebar: #ffffff;
+  --sidebar-foreground: #4a4658;
+  --sidebar-primary: #e8b4cb;
+  --sidebar-primary-foreground: #ffffff;
+  --sidebar-accent: #fce7f3;
+  --sidebar-accent-foreground: #6b4d5c;
+  --sidebar-border: #e6dff0;
+}
+
+/* 다크 모드 */
+.dark {
+  --background: #1a1a1a;
+  --foreground: #ffffff;
+  --primary: #e8b4cb;
+  --primary-foreground: #ffffff;
+  --secondary: #2a2a2a;
+  --secondary-foreground: #ffffff;
+  --muted: #2a2a2a;
+  --muted-foreground: #a0a0a0;
+  --accent: #2a2a2a;
+  --accent-foreground: #ffffff;
+  --destructive: #e8a4a4;
+  --destructive-foreground: #ffffff;
+  --border: #2a2a2a;
+  --input: #2a2a2a;
+  --ring: #e8b4cb;
+}
+
+/* 기본 스타일 */
+* {
+  border-color: var(--border);
+  outline-color: var(--ring);
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-family);
+  font-size: var(--font-size);
+  line-height: 1.5;
+}
+
+/* 부드러운 hover 효과 */
+.cute-hover {
+  transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1), box-shadow 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.cute-hover:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 25px -8px rgba(232, 180, 203, 0.3);
+}
+
+/* 학생 그리드 레이아웃 */
+.student-grid-7cols {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 12px;
+  width: 100%;
+  justify-items: center;
+  align-items: start;
+  max-width: 1600px;
+  margin: 0 auto;
+}
+
+.student-grid-5cols {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 14px;
+  width: 100%;
+  justify-items: center;
+  align-items: start;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+/* 반응형 그리드 */
+@media (max-width: 640px) {
+  .student-grid-7cols,
+  .student-grid-5cols {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+  }
+  
+  body {
+    font-size: 13px;
+  }
+}
+
+@media (min-width: 641px) and (max-width: 900px) {
+  .student-grid-7cols,
+  .student-grid-5cols {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 11px;
+  }
+}
+
+@media (min-width: 901px) and (max-width: 1200px) {
+  .student-grid-7cols {
+    grid-template-columns: repeat(4, 1fr);
+  }
+  .student-grid-5cols {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+@media (min-width: 1201px) and (max-width: 1500px) {
+  .student-grid-7cols {
+    grid-template-columns: repeat(6, 1fr);
+  }
+  .student-grid-5cols {
+    grid-template-columns: repeat(5, 1fr);
+  }
+}
+
+/* 성능 최적화 */
+.gpu-accelerated {
+  transform: translateZ(0);
+  will-change: transform;
+}
+
+.smooth-scroll {
+  scroll-behavior: smooth;
+  -webkit-overflow-scrolling: touch;
+}
+
+/* 메모리 최적화 */
+.memory-optimized {
+  contain: layout style paint;
+  content-visibility: auto;
+  contain-intrinsic-size: 200px 300px;
+}
+
+.lazy-loading {
+  content-visibility: auto;
+  contain-intrinsic-size: 0 400px;
+}
+
+/* 가상화 최적화 */
+.virtualized-container {
+  overflow: auto;
+  will-change: scroll-position;
+  contain: strict;
+}
+
+.virtualized-item {
+  contain: layout style paint;
+  will-change: transform;
+}
+
+/* 이미지 최적화 */
+.optimized-image {
+  content-visibility: auto;
+  object-fit: cover;
+  loading: lazy;
+}
+
+/* 메모리 효율적인 애니메이션 */
+.efficient-animation {
+  will-change: transform, opacity;
+  transform: translateZ(0);
+}
+
+.efficient-animation:not(:hover):not(:focus) {
+  will-change: auto;
+}
+
+/* 애니메이션 */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 20px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+.fade-in-up {
+  animation: fadeInUp 0.5s ease-out;
+}
+
+/* 줄어든 애니메이션 (접근성 고려) */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
